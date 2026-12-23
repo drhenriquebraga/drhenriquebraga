@@ -18,10 +18,10 @@ I share projects with Lucas Brito and other builders through [radioterapia.ai](h
 - Medicine: Faculdade de Medicina da Universidade de São Paulo (FMUSP).
 - Residencies: Internal Medicine and Radiation Oncology, Hospital das Clínicas da FMUSP.
 - Board certification: Radiation Oncology, Sociedade Brasileira de Radioterapia.
-- Registrations: CREMESP 129263 · CREMERJ 52-111804-8 · RQE-SP 54873 · RQE-RJ 331440 · CNEN CB-8319.
+- Registrations: CREMESP 129263 · CREMERJ 52-0111804-8 · RQE-SP 54873 · RQE-RJ 31440 · CNEN CB-8319.
 - Training abroad: The Johns Hopkins Hospital, Baltimore.
 - Current roles: Head of the Radiation Therapy team at Rede Américas; Medical Coordinator of Oncology at Centro Médico Samaritano Barra da Tijuca, Rio de Janeiro.
-- Clinial Plataforms: Varian Eclipse and ARIA, Elekta Monaco and MOSAIQ
+- Clinical platforms: Varian Eclipse and ARIA, Elekta Monaco and MOSAIQ
 - Stack (Self): VBA; (AI): Python, Kotlin, PowerShell, JavaScript
 
 </details>
