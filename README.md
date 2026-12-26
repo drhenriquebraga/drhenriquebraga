@@ -30,7 +30,7 @@ I review AI-generated contours on CT and MRI and evaluate clinical reasoning in 
 
 I built Local Suite to compare how different AI models contour the same anatomy on CT and MRI. It runs third-party models locally on Windows. All contours are drafts for physician review.
 
-- **ContourLab** compares model outputs side by side and lets me edit contours before exporting an unapproved DICOM RTSTRUCT.
+- **ContourLab** shows how AI can support contouring in radiotherapy. I combined open-source segmentation models with my own post-processing code to delineate structures on CT and MRI across a wide range of anatomical sites. ContourLab exports draft contours as DICOM RTSTRUCT files for physician review.
 - **Click AI Segmentation** in Click AI Studio uses NVIDIA’s [NV-Segment-CT](https://huggingface.co/nvidia/NV-Segment-CT) to quickly draft 3D contours on CT. I click to mark what the model should include or exclude.
 - **DicomBridge** detects and converts DICOM formats that can prevent a study from loading in a treatment planning system.
 - **Nidus RT** shows how outlines drawn from two different angles intersect in 3D.
