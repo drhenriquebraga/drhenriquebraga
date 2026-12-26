@@ -10,7 +10,7 @@ I review AI-generated contours on CT and MRI and evaluate clinical reasoning in 
 
 ## Professional background
 
-- **Clinical leadership** — Regional Radiotherapy Coordinator (Head of Radiation Oncology) at Rede Américas in Rio de Janeiro. I lead peer review of contours and treatment plans. I previously served as Medical Coordinator of Oncology at Cancer Center Samaritano Avenida das Américas.
+- **Clinical leadership** — Regional Radiotherapy Coordinator (Head of Radiation Oncology) at Rede Américas in Rio de Janeiro. I lead peer review of contours and treatment plans. I previously served as Regional Medical Coordinator for Radiotherapy at Grupo Oncoclínicas, overseeing three radiotherapy units in Rio de Janeiro.
 - **Contouring and treatment planning** — I review target volumes (GTV, CTV and PTV) and organs at risk (OARs) for IMRT, VMAT, SRS and SBRT. My main areas include head and neck, CNS, lung and prostate cancers.
 - **AI model evaluation** — I check auto-segmentation results against anatomical landmarks and review LLM responses for clinical accuracy, patient safety and adherence to guidelines.
 - **Training** — Medical degree at the University of São Paulo (FMUSP), residencies in Internal Medicine and Radiation Oncology at Hospital das Clínicas da FMUSP, and an observership at The Johns Hopkins Hospital, Baltimore.
@@ -36,8 +36,6 @@ I built Local Suite to compare how different AI models contour the same anatomy 
 - **Nidus RT** shows how outlines drawn from two different angles intersect in 3D.
 - **THE FORGE** prepares CT datasets for training medical image segmentation models.
 - **3D Printed Bolus** creates draft STL models of custom boluses, molds and surface brachytherapy applicators.
-- **Recon 3D** displays anatomy in multiple planes and as 3D surfaces.
-- **Elastic RT** performs deformable image registration between two image series.
 - **Lung RT** drafts lung nodule contours and helps researchers study respiratory motion on 4D CT.
 - **NeuroRT** uses brain MRI segmentation to study target delineation for central nervous system (CNS) tumors. Physicians can review draft contours of gliomas, meningiomas and brain metastases.
 
