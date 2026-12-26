@@ -4,6 +4,10 @@ I'm a board-certified radiation oncologist in Brazil focused on medical AI train
 
 I review AI-generated contours on CT and MRI and evaluate clinical reasoning in large language models (LLMs). When a model makes a mistake, I explain what it missed, why it matters for treatment planning and how to correct it.
 
+[LinkedIn](https://www.linkedin.com/in/henriquefbraga/?locale=en-US) · [X @radioterapiabr](https://x.com/radioterapiabr) · [Professional website](https://drhenriquebraga.com.br/) · [YouTube](https://www.youtube.com/@podirradiar)
+
+**Instagram** · [@radioterapia.ai](https://www.instagram.com/radioterapia.ai/) · [@radioterapiabr](https://www.instagram.com/radioterapiabr/) · [@podirradiar](https://www.instagram.com/podirradiar/)
+
 ## Professional background
 
 - **Clinical leadership** — Regional Radiotherapy Coordinator (Head of Radiation Oncology) at Rede Américas in Rio de Janeiro. I lead peer review of contours and treatment plans. I previously served as Medical Coordinator of Oncology at Cancer Center Samaritano Avenida das Américas.
@@ -79,10 +83,8 @@ Alongside [Local Suite](https://github.com/drhenriquebraga/local-suite) and [Pho
 - **Oficina** offers six tracks with an AI tutor covering auto-contouring, data security, Brazil’s LGPD, informed consent for AI, CFM Resolution 2454 and 3D-printed brachytherapy applicators.
 - **Radioterapia Arcade** includes **Anatomo Arcade** for cross-sectional anatomy and **[Orbital Hospital](https://virtual-linac.henriquebraga.workers.dev/_latest/)**, a 3D hospital where visitors explore **Care Path** and professionals play **Therapy Quest**.
 
-## Writing and contact
+## Writing on Instagram
 
-On Instagram [@radioterapia.ai](https://www.instagram.com/radioterapia.ai/), I write about AI in radiotherapy. **THE RADAR** is one of my recurring series, highlighting tools, models and datasets from other developers.
-
-[LinkedIn](https://www.linkedin.com/in/henriquefbraga/?locale=en-US) · [Professional website](https://drhenriquebraga.com.br/) · [@radioterapiabr](https://www.instagram.com/radioterapiabr/) · [@podirradiar](https://www.instagram.com/podirradiar/) · [YouTube](https://www.youtube.com/@podirradiar)
+On [@radioterapia.ai](https://www.instagram.com/radioterapia.ai/), I write about AI in radiotherapy. **THE RADAR** is one of my recurring series, highlighting tools, models and datasets from other developers.
 
 Each project has its own scope, license and usage conditions. These tools do not replace professional judgment. AI outputs are drafts for physician review. Read the warnings in each repository before use.
